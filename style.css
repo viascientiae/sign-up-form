@@ -20,6 +20,7 @@ header {
 }
 
 header > section:first-child {
+    height: 18vh;
     margin-top: 30vh;
 }
 
