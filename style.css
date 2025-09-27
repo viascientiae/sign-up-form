@@ -31,10 +31,18 @@ main {
     flex-basis: 70%;
 }
 
+.main-wrapper {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
 header {
     background-image: url(bg-image.jpg);
     background-size: cover;
-    background-position: center;
+    background-position: center;        
     display: flex;
     flex-direction: column;
 }
