@@ -13,6 +13,11 @@ header > section:first-child {
     opacity: 0.5;
 }
 
+header > section:first-child > img {
+    display: block;
+    width: 100%;
+}
+
 h1 {
     text-align: center;
 }
