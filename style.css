@@ -11,6 +11,14 @@ body {
 }
 
 header {
+    flex-basis: 30%;
+}
+
+main {
+    flex-basis: 70%;
+}
+
+header {
     background-image: url(bg-image.jpg);
     display: flex;
     flex-direction: column;
