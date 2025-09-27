@@ -21,7 +21,7 @@ header {
 
 header > section:first-child {
     height: 18vh;
-    margin-top: 30vh;
+    margin-top: 20vh;
 }
 
 header > section:last-child {
