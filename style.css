@@ -84,3 +84,8 @@ main > article:first-child {
     height: 24vh;
     background-color: white;
 }
+
+.form-submit {
+    height: 38vh;
+    background-color: whitesmoke;
+}
