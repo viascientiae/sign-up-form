@@ -32,7 +32,7 @@ main {
     flex-basis: 70%;
 }
 
-.main-wrapper {
+main {
     height: 100vh;
     display: flex;
     flex-direction: column;
@@ -75,6 +75,6 @@ header a {
     color: white;
 }
 
-.main-wrapper {
+main {
     padding: 0 5vw;
 }
