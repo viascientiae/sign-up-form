@@ -15,9 +15,10 @@ header > section:first-child {
 
 header > section:first-child > img {
     display: block;
-    width: 100%;
+    width: 5vw;
 }
 
 h1 {
     text-align: center;
+    color: white;
 }
