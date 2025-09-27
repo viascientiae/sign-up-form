@@ -4,6 +4,8 @@ body {
 
 header {
     background-image: url(bg-image.jpg);
+    display: flex;
+    flex-direction: column;
 }
 
 h1 {
