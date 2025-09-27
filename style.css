@@ -74,3 +74,8 @@ header p {
 header a {
     color: white;
 }
+
+main > article:first-child {
+    height: 38vh;
+    background-color: whitesmoke;
+}
