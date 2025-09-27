@@ -11,6 +11,9 @@ header {
 header > section:first-child {
     background-color: black;
     opacity: 0.5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 header > section:first-child > img {
