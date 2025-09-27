@@ -56,3 +56,12 @@ h1 {
     text-align: center;
     color: white;
 }
+
+header p {
+    color: white;
+    text-align: center;
+}
+
+header a {
+    color: white;
+}
