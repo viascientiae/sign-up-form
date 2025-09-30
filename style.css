@@ -6,6 +6,11 @@
     box-sizing: border-box;
 }
 
+@font-face {
+    font-family: norseBold;
+    src: url(Norse-Bold.otf);
+}
+
 :root {
     --logo-section-height: 12vh;
     --logo-section-margin-top: 18vh;
@@ -69,6 +74,8 @@ header > section:first-child > img {
 h1 {
     text-align: center;
     color: white;
+    font-family: norseBold;
+    font-size: calc(var(--logo-section-height) * 3/4);
 }
 
 header p {
