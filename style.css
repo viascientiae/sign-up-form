@@ -93,4 +93,5 @@ main > article:first-child {
 .form-submit {
     height: calc(var(--logo-section-height) + var(--logo-section-margin-top));
     background-color: whitesmoke;
+    box-shadow: 0 10px 10px 10px black;
 }
