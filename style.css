@@ -86,11 +86,11 @@ main > article:first-child {
 }
 
 .form-inputs {
-    height: 24vh;
+    height: calc(100vh - (2 * (var(--logo-section-height) + var(--logo-section-margin-top))));
     background-color: white;
 }
 
 .form-submit {
-    height: 38vh;
+    height: calc(var(--logo-section-height) + var(--logo-section-margin-top));
     background-color: whitesmoke;
 }
