@@ -6,6 +6,11 @@
     box-sizing: border-box;
 }
 
+:root {
+    --logo-section-height: 10vh;
+    --logo-section-margin-top: 20vh;
+}
+
 body {
     display: flex;
     height: 100vh;
@@ -20,8 +25,8 @@ header {
 }
 
 header > section:first-child {
-    height: 18vh;
-    margin-top: 20vh;
+    height: var(--logo-section-height);
+    margin-top: var(--logo-section-margin-top);
 }
 
 header > section:last-child {
@@ -76,7 +81,7 @@ header a {
 }
 
 main > article:first-child {
-    height: 38vh;
+    height: calc(var(--logo-section-height) + var(--logo-section-margin-top));
     background-color: whitesmoke;
 }
 
