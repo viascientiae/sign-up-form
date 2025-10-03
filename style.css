@@ -99,6 +99,8 @@ main > article:first-child {
     justify-content: flex-end;
     padding-left: 5vw;
     padding-right: 10vw;
+    font-size: 1.5vw;
+    font-weight: 600;
 }
 
 main > article:first-child > p:last-child {
