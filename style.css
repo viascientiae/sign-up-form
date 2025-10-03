@@ -96,6 +96,12 @@ main > article:first-child {
     flex-direction: column;
     gap: 2vh;
     justify-content: flex-end;
+    padding-left: 5vw;
+    padding-right: 10vw;
+}
+
+main > article:first-child > p:last-child {
+    margin-bottom: 5vh;
 }
 
 main > article:first-child {
