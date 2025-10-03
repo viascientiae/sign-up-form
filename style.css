@@ -92,6 +92,13 @@ header a {
 }
 
 main > article:first-child {
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+    justify-content: flex-end;
+}
+
+main > article:first-child {
     height: calc(var(--logo-section-height) + var(--logo-section-margin-top));
     background-color: whitesmoke;
 }
