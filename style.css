@@ -124,6 +124,10 @@ main > article:first-child {
     gap: 1vh 5vw;
 }
 
+h2 {
+    flex-basis: 100%;
+}
+
 .form-inputs {
     height: calc(100vh - (2 * (var(--logo-section-height) + var(--logo-section-margin-top))));
     background-color: white;
