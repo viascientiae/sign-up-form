@@ -143,6 +143,11 @@ h2 {
 }
 
 .form-submit {
+    padding-top: 4vh;
+    padding-left: 5vw;
+}
+
+.form-submit {
     height: calc(var(--logo-section-height) + var(--logo-section-margin-top));
     background-color: whitesmoke;
     box-shadow: 0 10px 10px 10px black;
