@@ -145,6 +145,10 @@ h2 {
 .form-submit {
     padding-top: 4vh;
     padding-left: 5vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
 }
 
 .form-submit {
