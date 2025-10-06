@@ -121,7 +121,7 @@ main > article:first-child {
     justify-content: flex-start;
     align-items: center;
     align-content: center;
-    gap: 1vh 5vw;
+    gap: 2vh 5vw;
 }
 
 h2 {
