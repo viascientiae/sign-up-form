@@ -113,6 +113,7 @@ main > article:first-child {
 }
 
 .form-inputs {
+    padding-top: 2vh;
     padding-left: 5vw;
     padding-right: 10vw;
     display: flex;
