@@ -120,7 +120,7 @@ main > article:first-child {
     flex-wrap: wrap;
     justify-content: flex-start;
     align-items: center;
-    align-content: center;
+    align-content: flex-start;
     gap: 2vh 5vw;
 }
 
