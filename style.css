@@ -160,7 +160,15 @@ input {
     font-style: inherit;
 }
 
+input:user-valid {
+    border: 1px solid blue;
+    background-color: white;
+}
 
+input:user-invalid {
+    border: 1px solid red;
+    background-color: white;
+}
 
 .form-submit {
     padding: 4vh 5vw 4vh;
