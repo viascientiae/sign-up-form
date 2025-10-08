@@ -157,7 +157,10 @@ input {
     border: 1px solid lightgrey;
     border-radius: 0.25vw;
     padding: 1vw;
+    font-style: inherit;
 }
+
+
 
 .form-submit {
     padding: 4vh 5vw 4vh;
