@@ -187,4 +187,6 @@ input:user-invalid {
 button {
     padding: 1.75vh 3.5vw;
     border-radius: 0.5vw;
+    background-color: darkgreen;
+    border: none;
 }
