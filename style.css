@@ -80,7 +80,7 @@ h1 {
     text-align: center;
     color: white;
     font-family: norseBold;
-    font-size: calc(var(--logo-section-height) * 3/4);
+    font-size: calc(var(--logo-section-height) * 9/10);
 }
 
 header p {
