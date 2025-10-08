@@ -194,3 +194,7 @@ button {
     font-family: inherit;
     font-size: 1rem;
 }
+
+.form-submit > p {
+    font-size: 1.05rem;
+}
